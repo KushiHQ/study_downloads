@@ -2,6 +2,10 @@
 
 Lessons, practice and exam preparation from [Kushi Study](https://study.kushi.ng).
 
-The Windows app is being prepared. When it is ready, the installer will be on the [Releases](https://github.com/KushiHQ/study_downloads/releases) page.
+## [Download for Windows](https://github.com/KushiHQ/study_downloads/releases/latest/download/Kushi-Study-Setup.exe)
 
-This page only holds installers. For help, visit [study.kushi.ng](https://study.kushi.ng).
+Open the file to install. You don't need an administrator password. Windows may say the publisher is unknown. Choose **More info**, then **Run anyway**.
+
+Works on 64-bit Windows 10 (version 1809 or later) and Windows 11. The app updates itself when a new version comes out.
+
+There is no Mac or Linux version yet. You can use Kushi Study in your browser at [study.kushi.ng](https://study.kushi.ng).
